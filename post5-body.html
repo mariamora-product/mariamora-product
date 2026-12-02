@@ -1,0 +1,47 @@
+<p>How many projects start as a simple conversation with AI and end up becoming something worth building? It's happened to me with several personal projects. They started in the chat, which is exactly what you need to validate an idea. And they grew.</p>
+<p>One of them, Alligo, was the classic project that looks simple and keeps getting more complex. I started it in the chat and, once I saw its potential, moved it to a repository to work locally. It was the right call, but something got lost along the way: I wanted to document the UX decisions I'd made for my portfolio, and after several weeks and several automatic summaries of the conversation, some of them were gone. I had to rebuild them from memory.</p>
+<p>A quick note before we go on: if you're working on a product that already exists, the norm is to work directly in its repository, without going through a chat. This article is about the other case: ideas that start from scratch.</p>
+<h2>Why things get lost</h2>
+<p>AI doesn't remember the way we do: with every message, it processes the whole conversation again. The longer it gets, the easier it is for it to bring back a decision you'd already changed.</p>
+<p>And when the chat fills up, it gets summarized. But every summary loses something, and what's lost doesn't come back.</p>
+<h2>Chat and repo: each at the right time</h2>
+<p>It's not about picking a side. Each one has its phase.</p>
+<p><strong>The chat, to get started:</strong></p>
+<ul>
+<li><strong>No setup.</strong> Open it and go.</li>
+<li><strong>From anywhere.</strong> Including your phone, perfect for making the most of spare moments.</li>
+<li><strong>Fast.</strong> Great for exploring, validating an idea or solving specific tasks.</li>
+</ul>
+<p><strong>The repo, for when the project grows:</strong></p>
+<ul>
+<li><strong>Everything is on record.</strong> Decisions, files and history aren't lost when the conversation gets summarized.</li>
+<li><strong>Branches to explore.</strong> Try alternatives without touching the good version, and what you discard stays saved.</li>
+<li><strong>Control.</strong> You see every change and can roll back if something breaks.</li>
+</ul>
+<h2>How I make the move</h2>
+<p>Starting with a quick prototype and moving to a repository later isn't something I invented: it's the workflow the tools themselves recommend. In its <a href="https://claude.com/resources/tutorials/prototype-ai-powered-apps-with-claude-artifacts">tutorial on artifacts</a>, Anthropic presents them as ideal for testing and showing an idea, and suggests taking the code to your editor and continuing with Claude Code when you need something more solid. In <a href="https://uxdesign.cc/vibe-coding-tips-for-product-designers-cb19ce37facf">UX Collective</a>, Benhur Senabathi gives product designers the same advice: start in a simple tool and jump to a code environment when the project gets complex. Starting fast isn't improvising; it's phase one.</p>
+<p>What is mine is how I'd do it today, with what I've learned:</p>
+<ol>
+<li><strong>The signal.</strong> When the roots start poking out of the pot, it's time to repot. My signal is the chat's first summary. Better to move at the first one than the third.</li>
+<li><strong>The handoff document.</strong> Code moves easily, but decisions live in the chat. Before I leave, I ask the AI for a document covering what the project is, which decisions were made and why (including the discarded ones), the design rules and what's left. The discarded ones are exactly what a summary eats.</li>
+<li><strong>The repo.</strong> I download the project files (or ask the AI to generate them), create a GitHub repository with the handoff document inside, and open that folder locally with Claude Code.</li>
+<li><strong>Ongoing work.</strong> I keep working locally, one conversation per task, saving new decisions to files as I go, not just at the end.</li>
+</ol>
+<h2>What you don't see in good design</h2>
+<p>When a design is well resolved, it looks easy. Whoever sees it might think it came out quickly and effortlessly. But behind a good solution there are usually many discarded decisions. And with AI, even more: we iterate so fast that in one afternoon we try what used to take weeks.</p>
+<p>That's why I document everything, including what doesn't make the final cut:</p>
+<ul>
+<li><strong>Discards explain the solution.</strong> To understand why something is the way it is, you need to see what was tried and why it didn't work.</li>
+<li><strong>The team learns from them.</strong> Nobody retries what's already been ruled out, and you share the reasoning, not just the result.</li>
+<li><strong>It's your case study.</strong> Decisions, with their why, show how you think. If you keep them as you go, your portfolio case almost writes itself.</li>
+</ul>
+<p>Code shows what was done. Documentation shows why.</p>
+<h2>What I'm taking away</h2>
+<p>Starting in the chat was the right call, and so was moving to a repo. What I've refined is the timing: now I can tell when a project no longer fits in a chat.</p>
+<p>And with the project on GitHub, I don't have to choose: I work locally when I'm at my computer, and from my phone with Claude Code in the cloud when I have a spare moment. Both start from the same repository.</p>
+<p>The repo also does more than keep me organized: it's where I meet developers and other designers. But that's a story for another article.</p>
+<p>A chat ends. A repo doesn't.</p>
+<p>What about you? What's your signal to move a project to a repo? Let me know in the comments.</p>
+<p><em>Sources: Anthropic, "Prototype AI-powered apps with Claude artifacts" and "Claude Code on the web" (October 2025); Benhur Senabathi, "Vibe coding tips for product designers," UX Collective.</em></p>
+<hr />
+<p><em>I'm María Mora, Lead Product Designer. You can see my work at <a href="https://mariamoragarcia.com">mariamoragarcia.com</a>.</em></p>
