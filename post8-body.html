@@ -1,0 +1,47 @@
+<p>AI has a small obsession: dividers. It puts them between sections, between the items of a list, between a heading and its text. I picture it designing and thinking: "There's a gap here… a divider. Another one here. And here, just in case, one more."</p>
+<p>So I asked the AI itself: what's in your code that makes you add so many dividers? It told me it has no rule that says so. It learned it from millions of websites and templates full of lines. And it said a line is easier than well-measured spacing: it separates things for sure, even if it isn't the best solution. In other words, it adds them just in case. Or so it says.</p>
+<p>Over time I realised dividers were just the tip of the iceberg. Project after project, I kept finding the same mistakes.</p>
+<p>These are the four that come up most.</p>
+<h2>1. AI doesn't use what it designs</h2>
+<p>It's the most common mistake. When AI reviews its work, it doesn't use it the way a person would: it looks at a screenshot. And in a screenshot you can't hover over anything, resize the window or try real data. So what you see at first glance comes out fine, and what shows up when you actually use the product is exactly what the designer has to review.</p>
+<ul>
+<li><p><strong>Hover</strong> (what happens when you move the mouse over something). Underlines nobody asked for, effects so subtle you can't see them, backgrounds that spill outside the component's margins. It's what I fix most often.</p></li>
+<li><p><strong>Tables that dance.</strong> You change a filter and the columns change width and position. That drives my OCD crazy. And it's not just me being fussy: a table is read by position, and if a column moves, the user has to find it again.</p></li>
+<li><p><strong>In-between sizes and long text.</strong> Columns that overlap when the window is 820 px wide, dropdowns that change width when the text gets longer.</p></li>
+<li><p><strong>Tiny icons.</strong> On mobile, tiny icons acting as buttons. The accessibility guidelines (<a href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html">WCAG 2.2</a>) ask for at least 24 × 24 px for anything you can tap, and Apple recommends 44 × 44.</p></li>
+</ul>
+<p>The most telling part: one of my projects had 26 automated tests, and none of them caught these issues. I found them myself, by looking at the screen.</p>
+<h2>2. AI fixes everything by adding</h2>
+<p>When AI doesn't know how to solve something, it adds something: a warning, a button, a step, a line. A big part of my job is simplifying: if that information already lives somewhere else, I remove it.</p>
+<ul>
+<li><p>A different button on every row of a table, until the table looks like a TV remote.</p></li>
+<li><p>Notifications when you tick a step, add a photo, finish a list. None of them are needed.</p></li>
+<li><p>And dividers, of course.</p></li>
+</ul>
+<p>It even does it when it writes. AI fills its texts with em dashes (—), that long dash that separates one idea from another. The em dash is the divider of text.</p>
+<h2>3. AI breaks its own rules</h2>
+<p>AI creates a rule and two screens later it breaks it. For example: we agree that only status labels get a coloured background, and a moment later it suggests an alert with a red background. Or it uses the browser's default checkboxes and dropdowns instead of the design system's.</p>
+<p>Some people will think: "That happens because your system isn't well documented." It is. But it doesn't matter: AI often skips it anyway.</p>
+<p>And it's not just my impression. Recent studies point the same way: <a href="https://arxiv.org/pdf/2512.20662">the more rules you give AI, the less likely it is to follow all of them</a>. And <a href="https://arxiv.org/html/2605.20382v1">when a rule clashes with a pattern it has seen thousands of times, the pattern often wins</a>.</p>
+<p>Sometimes it even claims it followed a rule without checking. In one of my projects I asked for a review of every colour: 13 combinations didn't meet the minimum accessibility level (WCAG AA). And the AI had written in the code that the contrast was correct. Nobody had measured it.</p>
+<h2>4. AI doesn't know who will use the product</h2>
+<p>It's the least frequent mistake, but the most serious. AI designs with the data you give it, but it knows nothing about the person who will use the product: what situation they're in, what worries them or how they work day to day. And that doesn't change how the product looks, but how it works.</p>
+<ul>
+<li><p><strong>The moment.</strong> In an app to request roadside assistance, the AI sent people straight to a form. Before that, you need to ask if anyone is injured. In the middle of an accident, nobody is in the mood for forms.</p></li>
+<li><p><strong>Priorities.</strong> AI sorts cases by delay, because that's what it can measure. A person knows that someone injured is more urgent than paperwork running late.</p></li>
+<li><p><strong>What nobody told it.</strong> In a tool for field technicians, it designed the whole process for ordering parts without knowing the technician already carries spare parts in the van.</p></li>
+</ul>
+<p>No AI knows that unless someone tells it. That's why you need someone who understands people and the business.</p>
+<h2>To be fair</h2>
+<p>I'm not perfect either. I work with several chats open at once and, more than once, I've asked the AI to fix a screen from one project in another project's conversation. So I guess I drive it up the wall too.</p>
+<h2>What I take away</h2>
+<p>AI is brilliant at building: it does in hours what used to take weeks.</p>
+<p>My best defence isn't writing longer prompts. It's simplifying and putting myself in the user's shoes. I use every screen myself until it looks perfect, and only when it passes my filter, which is a very demanding one, do I test it with users.</p>
+<p>For AI, more is more. A designer knows it isn't: our job is knowing what's needed and what's not.</p>
+<p>What about you? What do you correct most often when working with AI? Let me know in the comments.</p>
+<h2>Sources</h2>
+<ul>
+<li><p><a href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html">Understanding SC 2.5.8: Target Size (Minimum), W3C</a></p></li>
+<li><p><a href="https://arxiv.org/pdf/2512.20662">Quantifying Laziness, Decoding Suboptimality, and Context Degradation in Large Language Models (arXiv)</a></p></li>
+<li><p><a href="https://arxiv.org/html/2605.20382v1">Instruction-following vs. pattern-following across 13 models (arXiv)</a></p></li>
+</ul>
