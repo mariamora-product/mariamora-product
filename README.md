@@ -23,8 +23,8 @@
 
 <p align="center">
   <a href="https://humain-demo.pages.dev"><img src="assets/card-humain-2.png" alt="Humain: team costs and approvals for digital services companies. Live demo" width="32%" /></a>
-  <a href="https://mariamoragarcia.com/lab/alligo"><img src="assets/card-alligo-2.png" alt="alligo: roadside assistance, a driver app and an insurer console. Case study" width="32%" /></a>
-  <a href="https://mariamoragarcia.com/lab/smart-rodent-control"><img src="assets/card-src-2.png" alt="Smart Rodent Control: IoT pest control for a city's operations team. Case study" width="32%" /></a>
+  <a href="https://alligo.netlify.app"><img src="assets/card-alligo-2.png" alt="alligo: roadside assistance, a driver app and an insurer console. Live demo" width="32%" /></a>
+  <a href="https://smart-rodent-control.netlify.app"><img src="assets/card-src-2.png" alt="Smart Rodent Control: IoT pest control for a city's operations team. Live demo" width="32%" /></a>
 </p>
 
 
